@@ -39,9 +39,10 @@ Check for the following test cases for the search page.
 7. One test case with valid publishing year
 8. One test case with invalid publishing year
 9. One test case with valid wild card characters and that has partial book / author name / ISBN number.
+10. One test case with no text in the text box and hit the search button. Then the user will asked to enter the valid text in the search text box.
 
 The following is with Book_page test case
-10. Check whether the URL has an ISBN Number.
+11. Check whether the URL has an ISBN Number.
 
 
 # Prepared by Siva and Manasa

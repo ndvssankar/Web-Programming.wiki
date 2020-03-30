@@ -29,7 +29,6 @@ The following are the things to be considered for implementation for Book_page. 
 
 
 # Testing:
-<hr>
 Check for the following test cases on the search function.
 1. One test case with existing ISBN number
 2. One test case with book name

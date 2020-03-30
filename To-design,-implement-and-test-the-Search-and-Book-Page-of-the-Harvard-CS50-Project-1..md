@@ -14,22 +14,23 @@ The details can be as follows
 4. ISBN number
 5. Reviews that users have left for the book on your website.
 
-# Implement:
+# Implementation:
 The following are the things to be considered for implementation for search page:
-When the user enters the text and clicking on the button, it should redirect to  **/search**
+When the user enters the text and clicking on the button, it should redirect to **/search** app.route that routes to a search function.
 1. Get the data from the form
-2. User SQLAlchemy to get the book results based on the search query.
-3. Display the results in a tabular format with each book having the hyperlink as its ISBN number. /book_page?ISBN=ISBN_Number can be used as a URL.
+2. Use SQLAlchemy to get the book results based on the search query (There will be a Book entity).
+3. Display the results in a tabular format with each book having the hyperlink as its ISBN number. **/book_page?ISBN=ISBN_Number** can be used as a URL.
 4. The above URL can be used to redirect to Book_page that displays the book details.
 
-The following are the things to be considered for implementation for Book_page:
+The following are the things to be considered for implementation for Book_page. When the user clicks on the link that has displayed on the search results page, will redirects to /book_page app.route that routes to a book_page python function.
 1. Get the ISBN number from the URL.
 2. Issue the query to the database in order to get the book details.
 3. Render the HTML page (book_page.html) with the book details.
 
 
-# Test:
-Check for the following test cases for the search page.
+# Testing:
+<hr>
+Check for the following test cases on the search function.
 1. One test case with existing ISBN number
 2. One test case with book name
 3. One test case with author name
@@ -41,7 +42,7 @@ Check for the following test cases for the search page.
 9. One test case with valid wild card characters and that has partial book / author name / ISBN number.
 10. One test case with no text in the text box and hit the search button. Then the user will asked to enter the valid text in the search text box.
 
-The following is with Book_page test case
+The following is with Book_page test case that works on book_page function. 
 11. Check whether the URL has an ISBN Number.
 
 

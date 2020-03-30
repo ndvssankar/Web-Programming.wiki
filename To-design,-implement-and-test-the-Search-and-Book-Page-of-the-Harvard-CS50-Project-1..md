@@ -16,7 +16,7 @@ The details can be as follows
 
 # Implement:
 The following are the things to be considered for implementation for search page:
-When the user enters the text and clicking on the button, it should redirect to /search
+When the user enters the text and clicking on the button, it should redirect to ### /search
 1. Get the data from the form
 2. User SQLAlchemy to get the book results based on the search query.
 3. Display the results in a tabular format with each book having the hyperlink as its ISBN number. /book_page?ISBN=ISBN_Number can be used as a URL.
@@ -25,7 +25,7 @@ When the user enters the text and clicking on the button, it should redirect to 
 The following are the things to be considered for implementation for Book_page:
 1. Get the ISBN number from the URL.
 2. Issue the query to the database in order to get the book details.
-3. Render the HTML page (book_details.html) with the book details.
+3. Render the HTML page (book_page.html) with the book details.
 
 
 # Test:
